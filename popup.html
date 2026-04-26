@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YT TCP</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="hero">
+        <p class="eyebrow">YT TCP</p>
+        <h1>Transcript Copy</h1>
+        <p class="subtle" id="video-title">Checking current tab…</p>
+      </header>
+
+      <section class="panel">
+        <label class="field">
+          <span>Caption Track</span>
+          <select id="track-select" disabled>
+            <option>Loading…</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Output Mode</span>
+          <select id="mode-select" disabled>
+            <option value="plain">Pure Text</option>
+            <option value="timestamped">Text With Timestamp</option>
+          </select>
+        </label>
+
+        <div class="actions">
+          <button id="render-button" type="button" disabled>Load Transcript</button>
+          <button id="copy-button" class="secondary" type="button" disabled>Copy Text</button>
+        </div>
+
+        <p class="status" id="status" role="status">Open a YouTube watch page with captions.</p>
+        <textarea
+          id="transcript-output"
+          class="transcript-output"
+          readonly
+          placeholder="The generated transcript will appear here."
+        ></textarea>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
